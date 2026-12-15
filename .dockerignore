@@ -1,0 +1,4 @@
+# The image only copies files from resources/. Keep everything else, including
+# .env and the apps JSON with its access token, out of the build context.
+*
+!resources/
